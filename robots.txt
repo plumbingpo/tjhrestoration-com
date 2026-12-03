@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tjhrestoration.com/sitemap.xml
